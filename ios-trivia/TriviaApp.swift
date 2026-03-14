@@ -1,5 +1,5 @@
 //
-//  ios_triviaApp.swift
+//  TriviaApp.swift
 //  ios-trivia
 //
 //  Created by Brandon Jenniges on 3/14/26.
@@ -11,7 +11,7 @@ import SwiftUI
 struct ios_triviaApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            QuizView()
                 .preferredColorScheme(.dark)
         }
     }

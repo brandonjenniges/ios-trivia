@@ -1,5 +1,5 @@
 //
-//  ContentView.swift
+//  QuizView.swift
 //  ios-trivia
 //
 //  Created by Brandon Jenniges on 3/14/26.
@@ -7,7 +7,7 @@
 
 import SwiftUI
 
-struct ContentView: View {
+struct QuizView: View {
     @State private var viewModel = QuizViewModel()
 
     var body: some View {
@@ -96,5 +96,5 @@ struct ContentView: View {
 }
 
 #Preview {
-    ContentView()
+    QuizView()
 }
