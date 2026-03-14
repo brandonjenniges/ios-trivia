@@ -8,7 +8,7 @@
 import SwiftUI
 
 @main
-struct ios_triviaApp: App {
+struct TriviaApp: App {
     var body: some Scene {
         WindowGroup {
             QuizView()
